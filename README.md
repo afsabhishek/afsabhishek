@@ -81,8 +81,7 @@ val dante = Engineer()
 <tr>
 <td width="50%" valign="top">
 
-### 🎙️ KukuFM — Aravali Platform
-> *Multi-flavor Android monorepo powering KukuFM, Storizz, KukuTV, WowTV & Guru*
+### 🎙️ Expertise
 
 - 🎬 **Reel Player** — ExoPlayer/Media3 + Compose pipeline
 - 🔔 **FCM Notification Engine** — Deduplication, token hygiene
